@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:6d1010,100:c9a227&height=230&section=header&text=MOHSEN%20TIRNAZ&fontSize=46&fontColor=f5f5f5&desc=Code%20%E2%80%A2%20Create%20%E2%80%A2%20Innovate&descSize=18&descColor=c9a227&descAlignY=74&animation=fadeIn" alt="Mohsen Tirnaz — Full Stack Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:6d1010,100:c9a227&height=230&section=header&text=MOHSEN%20TIRNAZ&fontSize=46&fontColor=d3a360&desc=Code%20%E2%80%A2%20Create%20%E2%80%A2%20Innovate&descSize=18&descColor=c9a227&descAlignY=74&animation=fadeIn" alt="Mohsen Tirnaz — Full Stack Developer" width="100%" />
 
 <h2 align="center">Computer Engineer | Full Stack Developer | Web & Mobile App Designer</h2>
 
